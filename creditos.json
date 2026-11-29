@@ -502,5 +502,17 @@
   "licenca": "Própria",
   "pagina": "",
   "artigo": "Blog 1/006"
+ },
+ "ice-and-bone/005/livre_cranio_neandertal.jpg": {
+  "autor": "Gunnar Creutz",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg",
+  "artigo": "Blog 2/005"
+ },
+ "ice-and-bone/005/livre_caverna_denisova.jpg": {
+  "autor": "Демин Алексей Барнаул",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg",
+  "artigo": "Blog 2/005"
  }
 }
