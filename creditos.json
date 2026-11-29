@@ -514,5 +514,35 @@
   "licenca": "CC BY-SA 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg",
   "artigo": "Blog 2/005"
+ },
+ "the-last-road-out/004/livre_cemiterio_longyearbyen.jpg": {
+  "autor": "Kawon Kez Sel",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cemetery_in_Longyearbyen,_Svalbard,_July_2026.jpg",
+  "artigo": "Blog 4/004"
+ },
+ "the-last-road-out/004/nosso_mapa_svalbard.png": {
+  "autor": "nosso (base: Natural Earth)",
+  "licenca": "nossa; base Natural Earth em domínio público",
+  "pagina": "https://www.naturalearthdata.com/",
+  "artigo": "Blog 4/004"
+ },
+ "the-last-road-out/004/livre_seed_vault.jpg": {
+  "autor": "NordGen/Johan Bäckman",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Entrance_tunnel_for_Svalbard_Global_Seed_Vault.jpg",
+  "artigo": "Blog 4/004"
+ },
+ "the-last-road-out/004/livre_placa_urso.jpg": {
+  "autor": "Kawon Kez Sel",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Road_sign_warning_of_polar_bears,_Spitsbergen,_July_2026.jpg",
+  "artigo": "Blog 4/004"
+ },
+ "the-last-road-out/004/livre_sukkertoppen_lia.jpg": {
+  "autor": "R. Henrik Nilsson",
+  "licenca": "CC BY 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Residential_houses_from_N_NE_part_of_Longyearbyen_Svalbard_Sukkertoppen_in_background_May_23_2025.jpg",
+  "artigo": "Blog 4/004"
  }
 }

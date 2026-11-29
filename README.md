@@ -70,6 +70,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/003/livre_vila_edinburgh.jpg` | michael clarke stuff | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Edinburgh_of_the_Seven_Seas_02.jpg) |
 | `the-last-road-out/003/nosso_mapa_atlantico.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `the-last-road-out/003/nosso_mapa_evacuacao.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `the-last-road-out/004/livre_cemiterio_longyearbyen.jpg` | Kawon Kez Sel | CC0 | [link](https://commons.wikimedia.org/wiki/File:Cemetery_in_Longyearbyen,_Svalbard,_July_2026.jpg) |
+| `the-last-road-out/004/livre_placa_urso.jpg` | Kawon Kez Sel | CC0 | [link](https://commons.wikimedia.org/wiki/File:Road_sign_warning_of_polar_bears,_Spitsbergen,_July_2026.jpg) |
+| `the-last-road-out/004/livre_seed_vault.jpg` | NordGen/Johan Bäckman | Public domain | [link](https://commons.wikimedia.org/wiki/File:Entrance_tunnel_for_Svalbard_Global_Seed_Vault.jpg) |
+| `the-last-road-out/004/livre_sukkertoppen_lia.jpg` | R. Henrik Nilsson | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Residential_houses_from_N_NE_part_of_Longyearbyen_Svalbard_Sukkertoppen_in_background_May_23_2025.jpg) |
+| `the-last-road-out/004/nosso_mapa_svalbard.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
