@@ -95,4 +95,8 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-other-pantheons/005/kappa_sekien.jpg` | Toriyama Sekien (Japanese, *1712, †1788) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kappa_jap_myth.jpg) |
 | `the-other-pantheons/005/kitsune_nove_caudas.jpg` | Print artist: Utagawa Kuniyoshi (歌川国芳) Published by: Iseya Chusuke Published by: Echizenya Hachiemon | Public domain | [link](https://commons.wikimedia.org/wiki/File:Sangoku_yoko_zue_%E4%B8%89%E5%9B%BD%E5%A6%96%E7%8B%90%E5%9B%B3%E4%BC%9A_(The_Magic_Fox_of_Three_Countries)_(BM_2008,3037.07004_1).jpg) |
 | `the-other-pantheons/005/yoshitoshi_yorimasa_nue.jpg` | Tsukioka Yoshitoshi (Japan, 1839-1892) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Yorimasa_Awaiting_the_Nue_LACMA_M.84.31.343.jpg) |
+| `the-other-pantheons/009/kappa_hokusai.jpg` | Katsushika Hokusai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Hokusai_kappa.jpg) |
+| `the-other-pantheons/009/kappa_sekien.jpg` | Toriyama Sekien (Japanese, *1712, †1788) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kappa_jap_myth.jpg) |
+| `the-other-pantheons/009/met_netsuke_kappa.jpg` | The Metropolitan Museum of Art | Public domain (CC0, Met Open Access) | [link](https://www.metmuseum.org/art/collection/search/59104) |
+| `the-other-pantheons/009/pepinos_oferenda.jpg` | Jeanjung212 | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Kappa-dera_Temple_cucmber_offering.jpg) |
 | `the-other-pantheons/marca/cabecalho_v1.0.jpg` | The Other Pantheons (montagem própria sobre máscara Hannya do Met, CC0) | Própria |  |
