@@ -23,6 +23,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/004/livre_rosto_homo_longi.jpg` | Cicero Moraes | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Homo_longi_-_forensic_facial_approximation.jpg) |
 | `ice-and-bone/005/livre_caverna_denisova.jpg` | Демин Алексей Барнаул | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg) |
 | `ice-and-bone/005/livre_cranio_neandertal.jpg` | Gunnar Creutz | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg) |
+| `ice-and-bone/007/neumark_nord_lago.jpg` | Dirk Baunack | Public domain | [link](https://commons.wikimedia.org/wiki/File:Geiseltalsee_2005.jpg) |
+| `ice-and-bone/007/pinhoes.jpg` | Prosthetic Head | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Pine_Nuts_Macro.jpg) |
+| `ice-and-bone/007/spy_caverna.jpg` | Utilisateur:Bel Adone | Public domain | [link](https://commons.wikimedia.org/wiki/File:Spy_Cave_-_19.jpg) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
