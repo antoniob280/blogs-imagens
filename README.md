@@ -104,4 +104,7 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-other-pantheons/009/kappa_sekien.jpg` | Toriyama Sekien (Japanese, *1712, †1788) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kappa_jap_myth.jpg) |
 | `the-other-pantheons/009/met_netsuke_kappa.jpg` | The Metropolitan Museum of Art | Public domain (CC0, Met Open Access) | [link](https://www.metmuseum.org/art/collection/search/59104) |
 | `the-other-pantheons/009/pepinos_oferenda.jpg` | Jeanjung212 | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Kappa-dera_Temple_cucmber_offering.jpg) |
+| `the-other-pantheons/012/banshee_ilustracao_sec19.jpg` | W.H. Brooke | Public domain | [link](https://commons.wikimedia.org/wiki/File:Banshee.jpg) |
+| `the-other-pantheons/012/leabhar_na_huidhri_pagina.jpg` | AnonymousUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Ancientirishepic00dunnuoft_raw_0055.jpg) |
+| `the-other-pantheons/012/nosso_mapa_terras_celtas.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `the-other-pantheons/marca/cabecalho_v1.0.jpg` | The Other Pantheons (montagem própria sobre máscara Hannya do Met, CC0) | Própria |  |
