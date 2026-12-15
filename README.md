@@ -107,4 +107,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-other-pantheons/012/banshee_ilustracao_sec19.jpg` | W.H. Brooke | Public domain | [link](https://commons.wikimedia.org/wiki/File:Banshee.jpg) |
 | `the-other-pantheons/012/leabhar_na_huidhri_pagina.jpg` | AnonymousUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Ancientirishepic00dunnuoft_raw_0055.jpg) |
 | `the-other-pantheons/012/nosso_mapa_terras_celtas.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `the-other-pantheons/013/batten_connla.png` | John Dickson Batten | Public domain | [link](https://commons.wikimedia.org/wiki/File:Connla_and_the_Fairy_Maiden_-_Illustration.png) |
+| `the-other-pantheons/013/bull_rock.jpg` | Colin Park | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:On_Dursey_Island_-_Bull_Rock_as_seen_from_Dursey_Head_-_geograph.org.uk_-_6008936.jpg) |
+| `the-other-pantheons/013/duncan_riders_of_the_sidhe.jpg` | John Duncan | Public domain | [link](https://commons.wikimedia.org/wiki/File:Riders_of_th_Sidhe_(big).jpg) |
+| `the-other-pantheons/013/leabhar_laighneach_pagina.jpg` | Unknown authorUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Book_of_Leinster_Facsimilepage55.jpg) |
+| `the-other-pantheons/013/newgrange_exterior.jpg` | Gobbolino the witch's cat | CC0 | [link](https://commons.wikimedia.org/wiki/File:Newgrange_011.jpg) |
 | `the-other-pantheons/marca/cabecalho_v1.0.jpg` | The Other Pantheons (montagem própria sobre máscara Hannya do Met, CC0) | Própria |  |
