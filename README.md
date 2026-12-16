@@ -26,6 +26,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/007/neumark_nord_lago.jpg` | Dirk Baunack | Public domain | [link](https://commons.wikimedia.org/wiki/File:Geiseltalsee_2005.jpg) |
 | `ice-and-bone/007/pinhoes.jpg` | Prosthetic Head | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Pine_Nuts_Macro.jpg) |
 | `ice-and-bone/007/spy_caverna.jpg` | Utilisateur:Bel Adone | Public domain | [link](https://commons.wikimedia.org/wiki/File:Spy_Cave_-_19.jpg) |
+| `ice-and-bone/008/livre_machado_cobre.jpg` | АлександрЛаптев | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Iceman%27s_Copper_Axe.jpg) |
+| `ice-and-bone/008/livre_punhal_otzi.png` | Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A., Pernter, P. and Pelegrin, J. | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:%C3%96tzi_the_Iceman_-_Dagger.png) |
+| `ice-and-bone/008/livre_tisenjoch.jpg` | Mai-Sachme | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg) |
+| `ice-and-bone/008/nosso_mapa_ultimo_dia.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
