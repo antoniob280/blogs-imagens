@@ -80,6 +80,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/004/nosso_mapa_svalbard.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `the-last-road-out/008/livre_seed_vault.jpg` | NordGen/Johan Bäckman | Public domain | [link](https://commons.wikimedia.org/wiki/File:Entrance_tunnel_for_Svalbard_Global_Seed_Vault.jpg) |
 | `the-last-road-out/008/nosso_mapa_svalbard.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `the-last-road-out/011/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
+| `the-last-road-out/011/livre_pitcairn_espaco_nasa.jpg` | Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center | Public domain | [link](https://commons.wikimedia.org/wiki/File:ISS002-E-10044_-_View_of_the_Pitcairn_Islands.jpg) |
+| `the-last-road-out/011/livre_selo_pitcairn.jpg` | Lysippos | Public domain | [link](https://commons.wikimedia.org/wiki/File:Stamp_pitcairn_islands_1,5_d.jpg) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
