@@ -63,6 +63,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/008/cassini_grand_finale.jpg` | NASA/JPL-Caltech | Public domain | [link](https://commons.wikimedia.org/wiki/File:PIA21439_-_Cassini_Grand_Finale_Dive_(Illustration).jpg) |
 | `light-years-wide/008/nosso_velocidades.png` | Light Years Wide (feito por código; dados NASA NSSDC) | nossa; dados em pesquisa.md | [link](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) |
 | `light-years-wide/008/saturno_cassini.jpg` | NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic | Public domain | [link](https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png) |
+| `light-years-wide/009/mom_z14_webb.jpg` | JWST | Public domain | [link](https://commons.wikimedia.org/wiki/File:MoM-z14_in_the_COSMOS_Legacy_Field_as_seen_by_the_NIRCam_instrument_aboard_the_JWST.png) |
+| `light-years-wide/009/nosso_escala_universo.png` | nosso (Light Years Wide) | nossa |  |
+| `light-years-wide/009/nosso_horizonte.png` | nosso (Light Years Wide) | nossa |  |
+| `light-years-wide/009/nosso_luz_esticada.png` | nosso (Light Years Wide) | nossa |  |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
