@@ -123,4 +123,7 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-other-pantheons/013/duncan_riders_of_the_sidhe.jpg` | John Duncan | Public domain | [link](https://commons.wikimedia.org/wiki/File:Riders_of_th_Sidhe_(big).jpg) |
 | `the-other-pantheons/013/leabhar_laighneach_pagina.jpg` | Unknown authorUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Book_of_Leinster_Facsimilepage55.jpg) |
 | `the-other-pantheons/013/newgrange_exterior.jpg` | Gobbolino the witch's cat | CC0 | [link](https://commons.wikimedia.org/wiki/File:Newgrange_011.jpg) |
+| `the-other-pantheons/014/borgia_56_mictlantecuhtli_quetzalcoatl.jpg` | Unknown authorUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg) |
+| `the-other-pantheons/014/mictlantecuhtli_templo_mayor.jpg` | Husky | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mictlantecuhtli_(Q109928629)_-_1.jpg) |
+| `the-other-pantheons/014/quetzalcoatl_ehecatl.jpg` | Unknown pre-Hispanic artist (Codex Borgia) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Quetzalcoatl_Ehecatl.jpg) |
 | `the-other-pantheons/marca/cabecalho_v1.0.jpg` | The Other Pantheons (montagem própria sobre máscara Hannya do Met, CC0) | Própria |  |
