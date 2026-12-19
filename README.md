@@ -30,6 +30,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/008/livre_punhal_otzi.png` | Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A., Pernter, P. and Pelegrin, J. | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:%C3%96tzi_the_Iceman_-_Dagger.png) |
 | `ice-and-bone/008/livre_tisenjoch.jpg` | Mai-Sachme | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg) |
 | `ice-and-bone/008/nosso_mapa_ultimo_dia.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `ice-and-bone/009/livre_white_sands_dem_pegadas.jpg` | NPS | Public domain | [link](https://commons.wikimedia.org/wiki/File:DEM_of_Human_Footprints_(9338fb36-ad48-4e84-97f1-e46175c9f996).jpg) |
+| `ice-and-bone/009/livre_white_sands_pegadas_humanas.jpg` | US Geological Service | Public domain | [link](https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg) |
+| `ice-and-bone/009/livre_white_sands_pintura_nps_rotulo.jpg` | uncredited National Park Service (NPS) artist | Public domain | [link](https://commons.wikimedia.org/wiki/File:Paleontological_landscape_painting,_White_Sands_National_Park,_United_States.jpg) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
