@@ -136,4 +136,8 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-other-pantheons/014/borgia_56_mictlantecuhtli_quetzalcoatl.jpg` | Unknown authorUnknown author | Public domain | [link](https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_56.jpg) |
 | `the-other-pantheons/014/mictlantecuhtli_templo_mayor.jpg` | Husky | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mictlantecuhtli_(Q109928629)_-_1.jpg) |
 | `the-other-pantheons/014/quetzalcoatl_ehecatl.jpg` | Unknown pre-Hispanic artist (Codex Borgia) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Quetzalcoatl_Ehecatl.jpg) |
+| `the-other-pantheons/015/met_adoradora_sumeria.jpg` | The Metropolitan Museum of Art | Public domain (CC0, Met Open Access) | [link](https://www.metmuseum.org/art/collection/search/329080) |
+| `the-other-pantheons/015/met_cabeca_touro_lira.jpg` | The Metropolitan Museum of Art | Public domain (CC0, Met Open Access) | [link](https://www.metmuseum.org/art/collection/search/324023) |
+| `the-other-pantheons/015/selo_galla.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Cylinder_seal_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07246.JPG) |
+| `the-other-pantheons/015/tabua_descida_ishtar.jpg` | Marie-Lan Nguyen | CC BY 2.5 | [link](https://commons.wikimedia.org/wiki/File:Ishtar_descent_to_the_Underworld_BM_ME_K.162.jpg) |
 | `the-other-pantheons/marca/cabecalho_v1.0.jpg` | The Other Pantheons (montagem própria sobre máscara Hannya do Met, CC0) | Própria |  |
