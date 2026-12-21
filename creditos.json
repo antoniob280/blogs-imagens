@@ -832,5 +832,35 @@
   "licenca": "Nossa (própria; dados Natural Earth, domínio público)",
   "pagina": "https://www.naturalearthdata.com",
   "artigo": "Blog 2/010"
+ },
+ "the-last-road-out/014/livre_tristao_iss.jpg": {
+  "autor": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ISS022-E-78919_-_View_of_Tristan_da_Cunha.jpg",
+  "artigo": "Blog 4/014"
+ },
+ "the-last-road-out/014/livre_alert_aerea.jpg": {
+  "autor": "US Mission Canada",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Snow_vehicle_in_Alert,_Nunavut.jpg",
+  "artigo": "Blog 4/014"
+ },
+ "the-last-road-out/014/livre_jamestown.jpg": {
+  "autor": "Kevstan",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Ladder_near_St._James_Cathedral_in_Jamestown_Saint_Helena.jpg",
+  "artigo": "Blog 4/014"
+ },
+ "the-last-road-out/014/livre_polo_estacao.jpg": {
+  "autor": "Bill Spindler, U.S. Antarctic Program, National Science Foundation",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amundsen-scott-south_pole_station_2007.jpg",
+  "artigo": "Blog 4/014"
+ },
+ "the-last-road-out/014/nosso_mapa_nemo.png": {
+  "autor": "The Last Road Out (our map); Earth image: NASA Blue Marble",
+  "licenca": "Public domain",
+  "pagina": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+  "artigo": "Blog 4/014"
  }
 }

@@ -104,6 +104,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/013/livre_estrada_gelo_akiachak.jpg` | Ljeanstack | CC BY-SA 4.0 (não havia foto livre de domínio público da estrada de gelo do Kuskokwim) | [link](https://commons.wikimedia.org/wiki/File:AkiachakAK.jpg) |
 | `the-last-road-out/013/livre_loja_vila.jpg` | WZibell | CC0 | [link](https://commons.wikimedia.org/wiki/File:Noorvik_Native_Store_and_Old_Town.jpg) |
 | `the-last-road-out/013/livre_porto_bethel_gelo.jpg` | Andrea Pokrzywinski | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Bethel_barge_harbor.jpg) |
+| `the-last-road-out/014/livre_alert_aerea.jpg` | US Mission Canada | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Snow_vehicle_in_Alert,_Nunavut.jpg) |
+| `the-last-road-out/014/livre_jamestown.jpg` | Kevstan | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Jacob%27s_Ladder_near_St._James_Cathedral_in_Jamestown_Saint_Helena.jpg) |
+| `the-last-road-out/014/livre_polo_estacao.jpg` | Bill Spindler, U.S. Antarctic Program, National Science Foundation | Public domain | [link](https://commons.wikimedia.org/wiki/File:Amundsen-scott-south_pole_station_2007.jpg) |
+| `the-last-road-out/014/livre_tristao_iss.jpg` | Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center | Public domain | [link](https://commons.wikimedia.org/wiki/File:ISS022-E-78919_-_View_of_Tristan_da_Cunha.jpg) |
+| `the-last-road-out/014/nosso_mapa_nemo.png` | The Last Road Out (our map); Earth image: NASA Blue Marble | Public domain | [link](https://visibleearth.nasa.gov/collection/1484/blue-marble) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
