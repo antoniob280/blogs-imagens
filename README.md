@@ -33,6 +33,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/009/livre_white_sands_dem_pegadas.jpg` | NPS | Public domain | [link](https://commons.wikimedia.org/wiki/File:DEM_of_Human_Footprints_(9338fb36-ad48-4e84-97f1-e46175c9f996).jpg) |
 | `ice-and-bone/009/livre_white_sands_pegadas_humanas.jpg` | US Geological Service | Public domain | [link](https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg) |
 | `ice-and-bone/009/livre_white_sands_pintura_nps_rotulo.jpg` | uncredited National Park Service (NPS) artist | Public domain | [link](https://commons.wikimedia.org/wiki/File:Paleontological_landscape_painting,_White_Sands_National_Park,_United_States.jpg) |
+| `ice-and-bone/010/livre_clovis_point_utah.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Clovis_point,_11500-9000_BC,_Sevier_County,_Utah,_chert_-_Natural_History_Museum_of_Utah_-_DSC07376.JPG) |
+| `ice-and-bone/010/livre_mamute_colombiano.jpg` | AbstractionBlue | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Columbian_Mammoth_LBT.jpg) |
+| `ice-and-bone/010/nosso_mapa_sitios_rotas.png` | Ice and Bone (map data: Natural Earth) | Nossa (própria; dados Natural Earth, domínio público) | [link](https://www.naturalearthdata.com) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
