@@ -862,5 +862,23 @@
   "licenca": "Public domain",
   "pagina": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
   "artigo": "Blog 4/014"
+ },
+ "light-years-wide/011/nosso_escada_luz.png": {
+  "autor": "nosso (Light Years Wide)",
+  "licenca": "nossa",
+  "pagina": "",
+  "artigo": "Blog 1/011"
+ },
+ "light-years-wide/011/andromeda_galex.jpg": {
+  "autor": "NASA/JPL-Caltech/K. Gordon (Univ. of Arizona) &amp; GALEX Science Team",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_Composite.jpg",
+  "artigo": "Blog 1/011"
+ },
+ "light-years-wide/011/webb_deep_field.jpg": {
+  "autor": "NASA, ESA, CSA, and STScI",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+  "artigo": "Blog 1/011"
  }
 }

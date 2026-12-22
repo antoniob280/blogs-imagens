@@ -75,6 +75,9 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/009/nosso_luz_esticada.png` | nosso (Light Years Wide) | nossa |  |
 | `light-years-wide/010/nosso_escala3_m87_voyager.png` | Light Years Wide (gráfico por código) | Própria |  |
 | `light-years-wide/010/nosso_escala4_dias_luz.png` | Light Years Wide (gráfico por código) | Própria |  |
+| `light-years-wide/011/andromeda_galex.jpg` | NASA/JPL-Caltech/K. Gordon (Univ. of Arizona) &amp; GALEX Science Team | Public domain | [link](https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_Composite.jpg) |
+| `light-years-wide/011/nosso_escada_luz.png` | nosso (Light Years Wide) | nossa |  |
+| `light-years-wide/011/webb_deep_field.jpg` | NASA, ESA, CSA, and STScI | Public domain | [link](https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg) |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
