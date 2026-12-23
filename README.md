@@ -36,6 +36,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/010/livre_clovis_point_utah.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Clovis_point,_11500-9000_BC,_Sevier_County,_Utah,_chert_-_Natural_History_Museum_of_Utah_-_DSC07376.JPG) |
 | `ice-and-bone/010/livre_mamute_colombiano.jpg` | AbstractionBlue | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Columbian_Mammoth_LBT.jpg) |
 | `ice-and-bone/010/nosso_mapa_sitios_rotas.png` | Ice and Bone (map data: Natural Earth) | Nossa (própria; dados Natural Earth, domínio público) | [link](https://www.naturalearthdata.com) |
+| `ice-and-bone/011/livre_agulhas_osso.jpg` | José-Manuel Benito | Public domain | [link](https://commons.wikimedia.org/wiki/File:Aguja_y_anzuelo_Paleolitico.jpg) |
+| `ice-and-bone/011/livre_mezhyrich_ossos.jpg` | Momotarou2012 | CC BY-SA 3.0 | [link](https://commons.wikimedia.org/wiki/File:Dwelling_made_with_mammoth_bones.jpg) |
+| `ice-and-bone/011/livre_parca_pele.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Man%27s_parka_and_pants,_Inuit,_southern_Baffin_Island,_Hudson_Bay,_1910-1914_-_Royal_Ontario_Museum_-_DSC00302.JPG) |
+| `ice-and-bone/011/livre_sibudu_abrigo.jpg` | M. Ecker | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:10.1371.journal.pone.0098359.g002.jpg) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
