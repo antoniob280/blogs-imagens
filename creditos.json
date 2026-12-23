@@ -904,5 +904,35 @@
   "licenca": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:10.1371.journal.pone.0098359.g002.jpg",
   "artigo": "Blog 2/011"
+ },
+ "the-last-road-out/015/livre_yakutsk_landsat.jpg": {
+  "autor": "USGS / NASA Landsat, mosaic made by this channel (relevo_lena.py)",
+  "licenca": "Public domain",
+  "pagina": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
+  "artigo": "Blog 4/015"
+ },
+ "the-last-road-out/015/livre_estacas_predio.jpg": {
+  "autor": "Kanadier",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jakutsk_Pfahlbau.jpg",
+  "artigo": "Blog 4/015"
+ },
+ "the-last-road-out/015/livre_poco_shergin.jpg": {
+  "autor": "Aleks7-12",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%85%D1%82%D0%B0_%D0%A8%D0%B5%D1%80%D0%B3%D0%B8%D0%BD%D0%B0.jpg",
+  "artigo": "Blog 4/015"
+ },
+ "the-last-road-out/015/livre_instituto_permafrost.jpg": {
+  "autor": "Vasilii Martynov",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Melnikov_Permafrost_Institute.jpg",
+  "artigo": "Blog 4/015"
+ },
+ "the-last-road-out/015/livre_estrada_gelo_lena.jpg": {
+  "autor": "Natxo Rodriguez (Vitoria-Gasteiz)",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lena_River_Ice_Road.jpg",
+  "artigo": "Blog 4/015"
  }
 }
