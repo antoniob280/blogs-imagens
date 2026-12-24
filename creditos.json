@@ -934,5 +934,29 @@
   "licenca": "CC BY-SA 2.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Lena_River_Ice_Road.jpg",
   "artigo": "Blog 4/015"
+ },
+ "light-years-wide/012/jupiter_interior_pia25062.jpg": {
+  "autor": "NASA/JPL-Caltech/SwRI/John E. Connerney",
+  "licenca": "Public domain (NASA)",
+  "pagina": "https://images.nasa.gov/details/PIA25062",
+  "artigo": "Blog 1/012"
+ },
+ "light-years-wide/012/cassini_nuvens_profundidade.jpg": {
+  "autor": "NASA/JPL/University of Arizona",
+  "licenca": "Public domain (NASA)",
+  "pagina": "https://images.nasa.gov/details/PIA02865",
+  "artigo": "Blog 1/012"
+ },
+ "light-years-wide/012/galileo_sonda_ilustracao.jpg": {
+  "autor": "NASA/Don Davis",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Galileo_Descent_Module_descends_through_Jupiter%27s_atmosphere,_artwork,_higher_resolution_(ACD95-0126).jpg",
+  "artigo": "Blog 1/012"
+ },
+ "light-years-wide/012/grs_fatias.jpg": {
+  "autor": "NASA/JPL-Caltech/SwRI",
+  "licenca": "Public domain (NASA)",
+  "pagina": "https://images.nasa.gov/details/PIA22177",
+  "artigo": "Blog 1/012"
  }
 }

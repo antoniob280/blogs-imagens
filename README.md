@@ -82,6 +82,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/011/andromeda_galex.jpg` | NASA/JPL-Caltech/K. Gordon (Univ. of Arizona) &amp; GALEX Science Team | Public domain | [link](https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_Composite.jpg) |
 | `light-years-wide/011/nosso_escada_luz.png` | nosso (Light Years Wide) | nossa |  |
 | `light-years-wide/011/webb_deep_field.jpg` | NASA, ESA, CSA, and STScI | Public domain | [link](https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg) |
+| `light-years-wide/012/cassini_nuvens_profundidade.jpg` | NASA/JPL/University of Arizona | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA02865) |
+| `light-years-wide/012/galileo_sonda_ilustracao.jpg` | NASA/Don Davis | Public domain | [link](https://commons.wikimedia.org/wiki/File:Galileo_Descent_Module_descends_through_Jupiter%27s_atmosphere,_artwork,_higher_resolution_(ACD95-0126).jpg) |
+| `light-years-wide/012/grs_fatias.jpg` | NASA/JPL-Caltech/SwRI | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA22177) |
+| `light-years-wide/012/jupiter_interior_pia25062.jpg` | NASA/JPL-Caltech/SwRI/John E. Connerney | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA25062) |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
