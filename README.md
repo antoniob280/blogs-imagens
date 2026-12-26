@@ -126,6 +126,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/015/livre_instituto_permafrost.jpg` | Vasilii Martynov | CC0 | [link](https://commons.wikimedia.org/wiki/File:Melnikov_Permafrost_Institute.jpg) |
 | `the-last-road-out/015/livre_poco_shergin.jpg` | Aleks7-12 | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%85%D1%82%D0%B0_%D0%A8%D0%B5%D1%80%D0%B3%D0%B8%D0%BD%D0%B0.jpg) |
 | `the-last-road-out/015/livre_yakutsk_landsat.jpg` | USGS / NASA Landsat, mosaic made by this channel (relevo_lena.py) | Public domain | [link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
+| `the-last-road-out/016/livre_begich_towers.jpg` | Quintin Soloviev | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Begich_Towers_Condominium_(Whittier,_Alaska).jpg) |
+| `the-last-road-out/016/livre_buckner_fora.jpg` | FairbanksMike | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Buckner_Building,_Whittier,_Alaska.jpg) |
+| `the-last-road-out/016/livre_tanques_1964.jpg` | The U.S. National Archives | No restrictions | [link](https://commons.wikimedia.org/wiki/File:4-64._Whittier_-_Twisted_bulk_tanks_(25765592723).jpg) |
+| `the-last-road-out/016/livre_tunel_entrada.jpg` | Gabor Eszes (UED77) | CC BY-SA 3.0 | [link](https://commons.wikimedia.org/wiki/File:AntonAndersonTunnel.jpg) |
+| `the-last-road-out/016/nosso_mapa_whittier.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
