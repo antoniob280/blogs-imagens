@@ -958,5 +958,11 @@
   "licenca": "Public domain (NASA)",
   "pagina": "https://images.nasa.gov/details/PIA22177",
   "artigo": "Blog 1/012"
+ },
+ "ice-and-bone/012/livre_cranio_neandertal.jpg": {
+  "autor": "Gunnar Creutz",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg",
+  "artigo": "Blog 2/012"
  }
 }

@@ -40,6 +40,7 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/011/livre_mezhyrich_ossos.jpg` | Momotarou2012 | CC BY-SA 3.0 | [link](https://commons.wikimedia.org/wiki/File:Dwelling_made_with_mammoth_bones.jpg) |
 | `ice-and-bone/011/livre_parca_pele.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Man%27s_parka_and_pants,_Inuit,_southern_Baffin_Island,_Hudson_Bay,_1910-1914_-_Royal_Ontario_Museum_-_DSC00302.JPG) |
 | `ice-and-bone/011/livre_sibudu_abrigo.jpg` | M. Ecker | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:10.1371.journal.pone.0098359.g002.jpg) |
+| `ice-and-bone/012/livre_cranio_neandertal.jpg` | Gunnar Creutz | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
