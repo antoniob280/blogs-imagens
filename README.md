@@ -87,6 +87,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/012/galileo_sonda_ilustracao.jpg` | NASA/Don Davis | Public domain | [link](https://commons.wikimedia.org/wiki/File:Galileo_Descent_Module_descends_through_Jupiter%27s_atmosphere,_artwork,_higher_resolution_(ACD95-0126).jpg) |
 | `light-years-wide/012/grs_fatias.jpg` | NASA/JPL-Caltech/SwRI | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA22177) |
 | `light-years-wide/012/jupiter_interior_pia25062.jpg` | NASA/JPL-Caltech/SwRI/John E. Connerney | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA25062) |
+| `light-years-wide/013/mar_horizonte.jpg` | Joshua Fuller joshuafuller | CC0 | [link](https://commons.wikimedia.org/wiki/File:Leigh-on-Sea_beach_sunset_(Unsplash).jpg) |
+| `light-years-wide/013/nosso_cold_spot.jpg` | NASA / WMAP Science Team (mapa); recorte e círculo nossos | Public domain | [link](https://commons.wikimedia.org/wiki/File:WMAP_2012.png) |
+| `light-years-wide/013/planck_cmb.jpg` | ESA and the Planck Collaboration | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg) |
+| `light-years-wide/013/wmap_7anos_bolhas.jpg` | NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:WMAP_2010.png) |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
