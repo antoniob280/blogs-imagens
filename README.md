@@ -140,6 +140,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/016/livre_tanques_1964.jpg` | The U.S. National Archives | No restrictions | [link](https://commons.wikimedia.org/wiki/File:4-64._Whittier_-_Twisted_bulk_tanks_(25765592723).jpg) |
 | `the-last-road-out/016/livre_tunel_entrada.jpg` | Gabor Eszes (UED77) | CC BY-SA 3.0 | [link](https://commons.wikimedia.org/wiki/File:AntonAndersonTunnel.jpg) |
 | `the-last-road-out/016/nosso_mapa_whittier.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `the-last-road-out/017/livre_estrada_nauta.jpg` | Peje suizo | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Carretera_Iquitos-Nauta.jpg) |
+| `the-last-road-out/017/livre_iquitos_aerea.jpg` | PsamatheM | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Iquitos-nX-6.jpg) |
+| `the-last-road-out/017/livre_iquitos_borracha_1900.jpg` | “Peru To-day” | Public domain | [link](https://commons.wikimedia.org/wiki/File:%E2%80%9CRubber_on_the_landing_stage_at_Iquitos%E2%80%9D.jpg) |
+| `the-last-road-out/017/livre_itaya_cheia.jpg` | Xlanu | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Estacion_de_lluvias,_Iquitos.jpg) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
