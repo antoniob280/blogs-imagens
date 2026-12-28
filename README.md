@@ -41,6 +41,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/011/livre_parca_pele.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Man%27s_parka_and_pants,_Inuit,_southern_Baffin_Island,_Hudson_Bay,_1910-1914_-_Royal_Ontario_Museum_-_DSC00302.JPG) |
 | `ice-and-bone/011/livre_sibudu_abrigo.jpg` | M. Ecker | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:10.1371.journal.pone.0098359.g002.jpg) |
 | `ice-and-bone/012/livre_cranio_neandertal.jpg` | Gunnar Creutz | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg) |
+| `ice-and-bone/013/livre_border_cave.jpg` | Androstachys | Public domain | [link](https://commons.wikimedia.org/wiki/File:Border_Cave01.jpg) |
+| `ice-and-bone/013/livre_paisley_coprolito.jpg` | Dr. Dennis LeRoy Jones | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Human_Coprolite_from_the_Paisley_Caves.jpg) |
+| `ice-and-bone/013/livre_venus_dolni_vestonice.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Doln%C3%AD_V%C4%9Bstonice_Venus_-_Fossils_in_the_Arppeanum_-_DSC05513.JPG) |
+| `ice-and-bone/013/livre_white_sands_dem_pegadas.jpg` | NPS | Public domain | [link](https://commons.wikimedia.org/wiki/File:DEM_of_Human_Footprints_(9338fb36-ad48-4e84-97f1-e46175c9f996).jpg) |
+| `ice-and-bone/013/nosso_mapa_evidencias.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
