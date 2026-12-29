@@ -96,6 +96,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/013/nosso_cold_spot.jpg` | NASA / WMAP Science Team (mapa); recorte e círculo nossos | Public domain | [link](https://commons.wikimedia.org/wiki/File:WMAP_2012.png) |
 | `light-years-wide/013/planck_cmb.jpg` | ESA and the Planck Collaboration | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg) |
 | `light-years-wide/013/wmap_7anos_bolhas.jpg` | NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:WMAP_2010.png) |
+| `light-years-wide/014/dss43_canberra.jpg` | NASA/JPL-Caltech | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA23797) |
+| `light-years-wide/014/rtg_voyager.jpg` | NASA/JPL-Caltech | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA25782) |
+| `light-years-wide/014/voyager_equipe_2024.jpg` | NASA/JPL-Caltech | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA26275) |
+| `light-years-wide/014/voyager_ilustracao.jpg` | NASA/JPL-Caltech | Public domain | [link](https://commons.wikimedia.org/wiki/File:An_artist%E2%80%99s_concept_of_the_Voyager_spacecraft.jpg) |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
