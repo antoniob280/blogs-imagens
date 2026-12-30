@@ -46,6 +46,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/013/livre_venus_dolni_vestonice.jpg` | Daderot | CC0 | [link](https://commons.wikimedia.org/wiki/File:Doln%C3%AD_V%C4%9Bstonice_Venus_-_Fossils_in_the_Arppeanum_-_DSC05513.JPG) |
 | `ice-and-bone/013/livre_white_sands_dem_pegadas.jpg` | NPS | Public domain | [link](https://commons.wikimedia.org/wiki/File:DEM_of_Human_Footprints_(9338fb36-ad48-4e84-97f1-e46175c9f996).jpg) |
 | `ice-and-bone/013/nosso_mapa_evidencias.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
+| `ice-and-bone/014/livre_cranio_spy.jpg` | We El | CC BY-SA 3.0 | [link](https://commons.wikimedia.org/wiki/File:Spy_Skull.jpg) |
+| `ice-and-bone/014/livre_maos_castillo.jpg` | Gabinete de Prensa del Gobierno de Cantabria | CC BY 3.0 es | [link](https://commons.wikimedia.org/wiki/File:Panel_de_manos_de_la_cueva_del_Castillo.jpg) |
+| `ice-and-bone/014/livre_mo_vaivem.jpg` | 고려 | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg) |
+| `ice-and-bone/014/livre_willendorf_rec.jpg` | User:MatthiasKabel | CC BY 2.5 | [link](https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf_03.jpg) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
