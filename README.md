@@ -104,6 +104,10 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `light-years-wide/014/rtg_voyager.jpg` | NASA/JPL-Caltech | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA25782) |
 | `light-years-wide/014/voyager_equipe_2024.jpg` | NASA/JPL-Caltech | Public domain (NASA) | [link](https://images.nasa.gov/details/PIA26275) |
 | `light-years-wide/014/voyager_ilustracao.jpg` | NASA/JPL-Caltech | Public domain | [link](https://commons.wikimedia.org/wiki/File:An_artist%E2%80%99s_concept_of_the_Voyager_spacecraft.jpg) |
+| `light-years-wide/015/gelo_marinho.jpg` | NASA ICE | Public domain | [link](https://commons.wikimedia.org/wiki/File:IceBridge_Arctic_2012_(7198508322).jpg) |
+| `light-years-wide/015/jupiter_hubble.jpg` | NASA/STSCI (S.T.A.R.S) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png) |
+| `light-years-wide/015/sol_sdo.jpg` | NASA Goddard Space Flight Center from Greenbelt, MD, USA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Massive_X-Class_Flare_Released_on_June_6_(full_disk)_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg) |
+| `light-years-wide/015/vermes_tubulares_noaa.jpg` | C. Van Dover (OAR/National Undersea Research Program (NURP); College of William &amp; Mary) | Public domain | [link](https://commons.wikimedia.org/wiki/File:Nur04505.jpg) |
 | `the-last-road-out/001/livre_adamstown.jpg` | doublecnz | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:Adamstown.jpg) |
 | `the-last-road-out/001/livre_bounty_bay.jpg` | Book author: Lady Belcher (Diana Jolliffe Belcher) 1803-1890 | Public domain | [link](https://commons.wikimedia.org/wiki/File:Bounty_Bay_mutineersofbount00belcuoft_0006.jpg) |
 | `the-last-road-out/001/livre_motim_bounty_dodd.jpg` | Robert Dodd | Public domain | [link](https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg) |
