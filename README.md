@@ -152,6 +152,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `the-last-road-out/017/livre_iquitos_aerea.jpg` | PsamatheM | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Iquitos-nX-6.jpg) |
 | `the-last-road-out/017/livre_iquitos_borracha_1900.jpg` | “Peru To-day” | Public domain | [link](https://commons.wikimedia.org/wiki/File:%E2%80%9CRubber_on_the_landing_stage_at_Iquitos%E2%80%9D.jpg) |
 | `the-last-road-out/017/livre_itaya_cheia.jpg` | Xlanu | CC BY-SA 4.0 | [link](https://commons.wikimedia.org/wiki/File:Estacion_de_lluvias,_Iquitos.jpg) |
+| `the-last-road-out/018/livre_caminhao_inverno.jpg` | Laika ac from USA | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Laika_ac_Kolyma_Highway_(6457671087).jpg) |
+| `the-last-road-out/018/livre_kadykchan.jpg` | Laika ac from USA | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Laika_ac_Kadykchan_(6480300811).jpg) |
+| `the-last-road-out/018/livre_magadan_baia_rec.jpg` | Maarten Takens | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Sea_of_Okhotsk_seen_from_Nagaev_Bay.jpg) |
+| `the-last-road-out/018/livre_ponte_kolyma_debin.jpg` | Oxonhutch at English Wikipedia | CC BY 2.5 | [link](https://commons.wikimedia.org/wiki/File:Kolyma-bridge.jpg) |
+| `the-last-road-out/018/livre_satelite_inverno.jpg` | NASA Worldview / GIBS (MODIS Land Rapid Response Team, NASA GSFC) | Public domain | [link](https://worldview.earthdata.nasa.gov/?t=2024-01-25&l=MODIS_Terra_CorrectedReflectance_TrueColor&v=127,58.5,154,66.5) |
 | `the-last-road-out/marca/cabecalho_v1.0.jpg` | Bob Wick, Bureau of Land Management (recorte de "My Public Lands Roadtrip- Dalton Highway in Alaska") | Public domain | [link](https://commons.wikimedia.org/wiki/File:My_Public_Lands_Roadtrip-_Dalton_Highway_in_Alaska_(18688661384).jpg) |
 | `the-other-pantheons/001/enma_pintura.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |
 | `the-other-pantheons/001/enma_pintura_rec.jpg` | Kawanabe Kyōsai | Public domain | [link](https://commons.wikimedia.org/wiki/File:Kyosai_painting_on_silk_of_Emma,_the_King_of_Hell,_walking_with_Jigokudayu.jpg) |

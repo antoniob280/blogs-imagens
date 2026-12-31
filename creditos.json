@@ -1120,5 +1120,35 @@
   "licenca": "CC BY 4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg",
   "artigo": "Blog 2/014"
+ },
+ "the-last-road-out/018/livre_satelite_inverno.jpg": {
+  "autor": "NASA Worldview / GIBS (MODIS Land Rapid Response Team, NASA GSFC)",
+  "licenca": "Public domain",
+  "pagina": "https://worldview.earthdata.nasa.gov/?t=2024-01-25&l=MODIS_Terra_CorrectedReflectance_TrueColor&v=127,58.5,154,66.5",
+  "artigo": "Blog 4/018"
+ },
+ "the-last-road-out/018/livre_magadan_baia_rec.jpg": {
+  "autor": "Maarten Takens",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sea_of_Okhotsk_seen_from_Nagaev_Bay.jpg",
+  "artigo": "Blog 4/018"
+ },
+ "the-last-road-out/018/livre_ponte_kolyma_debin.jpg": {
+  "autor": "Oxonhutch at English Wikipedia",
+  "licenca": "CC BY 2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kolyma-bridge.jpg",
+  "artigo": "Blog 4/018"
+ },
+ "the-last-road-out/018/livre_kadykchan.jpg": {
+  "autor": "Laika ac from USA",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laika_ac_Kadykchan_(6480300811).jpg",
+  "artigo": "Blog 4/018"
+ },
+ "the-last-road-out/018/livre_caminhao_inverno.jpg": {
+  "autor": "Laika ac from USA",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laika_ac_Kolyma_Highway_(6457671087).jpg",
+  "artigo": "Blog 4/018"
  }
 }
