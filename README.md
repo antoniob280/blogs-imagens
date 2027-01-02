@@ -50,6 +50,11 @@ Cada arquivo mantém a licença original; gráficos próprios são do blog indic
 | `ice-and-bone/014/livre_maos_castillo.jpg` | Gabinete de Prensa del Gobierno de Cantabria | CC BY 3.0 es | [link](https://commons.wikimedia.org/wiki/File:Panel_de_manos_de_la_cueva_del_Castillo.jpg) |
 | `ice-and-bone/014/livre_mo_vaivem.jpg` | 고려 | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Saddle_Quern_and_Milling_Stone.jpg) |
 | `ice-and-bone/014/livre_willendorf_rec.jpg` | User:MatthiasKabel | CC BY 2.5 | [link](https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf_03.jpg) |
+| `ice-and-bone/015/livre_catal_casa.jpg` | Verity Cridland | CC BY 2.0 | [link](https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk_view2.jpg) |
+| `ice-and-bone/015/livre_dmanisi_cranio.jpg` | Ryan Somma from Occoquan, USA | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Dmanisi-D3444._Homo_erectus_or_Homo_georgicus.jpg) |
+| `ice-and-bone/015/livre_gangrift.jpg` | Oscar Montelius | Public domain | [link](https://commons.wikimedia.org/wiki/File:G%C3%A5nggrift_vid_Luttra_i_Vesterg%C3%B6tland_(Montelius,_Sveriges_hednatid_(1877)_sid_55_fig_93)021.jpg) |
+| `ice-and-bone/015/livre_leopardo.jpg` | Bernard DUPONT from FRANCE | CC BY-SA 2.0 | [link](https://commons.wikimedia.org/wiki/File:Day_44_Leopard_(Panthera_pardus)_resting_in_a_tree_..._(53305039615).jpg) |
+| `ice-and-bone/015/nosso_mapa_lgm.png` | nosso (base: Natural Earth) | nossa; base Natural Earth em domínio público | [link](https://www.naturalearthdata.com/) |
 | `ice-and-bone/marca/cabecalho_v1.0.jpg` | Ice and Bone (montagem própria sobre pinturas de Lascaux, domínio público) | Própria |  |
 | `light-years-wide/001/livre_ferradura_hubble.jpg` | ESA/Hubble &amp; NASA | Public domain | [link](https://commons.wikimedia.org/wiki/File:Lensshoe_hubble.jpg) |
 | `light-years-wide/001/livre_m87_eht.jpg` | Event Horizon Telescope | CC BY 4.0 | [link](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg) |
